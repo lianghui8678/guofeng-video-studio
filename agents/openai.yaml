@@ -1,0 +1,4 @@
+interface:
+  display_name: "国风写实视频工坊"
+  short_description: "洁净锁脸、ComfyUI直出分镜、十字字幕、原音保留、剪映实体草稿与原生3:4封面"
+  default_prompt: "使用 $guofeng-video-studio，按我的文案、原音和角色参考图，制作国风写实竖屏视频、剪映实体草稿与 3 张 AI 原生视频号封面。"

@@ -1,0 +1,16 @@
+{
+  "title": "庭院生活智慧·演示",
+  "require_bone_visuals": true,
+  "bone_keywords": ["骨骼"],
+  "scenes": [
+    {"start": 0, "file": "assets/P01.png", "meaning": "庭院里的药案", "shot_size": "中"},
+    {"anchor": "老先生整理药案", "file": "assets/P02.png", "meaning": "整理物件的双手", "shot_size": "近"}
+  ],
+  "bone_library": [
+    {"file": "assets/B01.png", "meaning": "干净股骨教学模型", "shot_size": "特"}
+  ],
+  "titles": [
+    {"start": 0.1, "end": 2.2, "text": "庭院生活智慧", "size": 90, "center": [540, 210], "native_pop": true}
+  ],
+  "annotations": []
+}

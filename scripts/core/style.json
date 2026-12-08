@@ -1,0 +1,56 @@
+{
+  "name": "forest-physician-video-v1",
+  "max_duration_seconds": 900,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "video_encoder": "auto",
+  "caption_font": "Microsoft YaHei",
+  "caption_font_file": "",
+  "caption_size_px": 70,
+  "caption_color": "#FFF1D1",
+  "caption_outline_px": 1.25,
+  "caption_shadow_px": 0.6,
+  "caption_center": [
+    540,
+    1390
+  ],
+  "caption_max_width": 900,
+  "caption_max_chars": 10,
+  "caption_backdrop": true,
+  "keyword_font": "Ma Shan Zheng",
+  "keyword_size_px": 72,
+  "keyword_outline_px": 2,
+  "keyword_shadow_px": 1,
+  "keyword_center": [
+    540,
+    220
+  ],
+  "keyword_color": "#FFF0C0",
+  "keyword_pop_ms": [
+    130,
+    210
+  ],
+  "keyword_entrance": "quiet",
+  "picture_zoom": [
+    1.012,
+    1.056
+  ],
+  "transition_seconds": 0.16666666666666666,
+  "music_gain": 0,
+  "music_loop_seconds": null,
+  "motion_mode": "Photorealistic forest courtyard; mixed shot sizes; bone-model cutaways; silent except original narration",
+  "voice_mode": "provided or locally generated narration; preserve final audio",
+  "opening_title_mode": "spoken hook and publishing title",
+  "narration_file": "narration.wav",
+  "transition_alignment": "end_at_anchor",
+  "draft_native_stills": true,
+  "music_generator": "none",
+  "keyword_font_file": "",
+  "keyword_font_expected_postscript": "MaShanZheng-Regular",
+  "keyword_fade_ms": [
+    140,
+    180
+  ],
+  "keyword_scale_from": 95
+}

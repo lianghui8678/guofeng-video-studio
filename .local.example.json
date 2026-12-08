@@ -1,0 +1,17 @@
+{
+  "project_root": "D:/projects/my-video-workspace",
+  "output_root": "D:/projects/my-video-workspace/runs",
+  "runtime_python": "D:/projects/my-video-workspace/.video-runtime/Scripts/python.exe",
+  "asr_model": "D:/models/faster-whisper-large-v3-turbo",
+  "asr_device": "cuda",
+  "asr_site": [],
+  "asr_dll_dirs": [],
+  "comfyui_root": "D:/ComfyUI",
+  "comfyui_python": "D:/ComfyUI/.venv/Scripts/python.exe",
+  "comfyui_model_paths": "D:/projects/my-video-workspace/h3-comic/config/model_paths.yaml",
+  "comfyui_base_url": "http://127.0.0.1:8188",
+  "jianying_library": "D:/JianyingPro Drafts",
+  "jianying_index": "C:/Users/<YOUR_USER>/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft/root_meta_info.json",
+  "voicebox_url": "http://127.0.0.1:17493",
+  "voicebox_profile_config": ""
+}

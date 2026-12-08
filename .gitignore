@@ -1,0 +1,10 @@
+.local.json
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.video-runtime/
+runs/
+outputs/
+.DS_Store
+Thumbs.db

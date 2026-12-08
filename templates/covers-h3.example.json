@@ -1,0 +1,40 @@
+{
+  "width": 1536,
+  "height": 2048,
+  "unet": "minimax_h3_image_pruned_w4a8.safetensors",
+  "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+  "vae": "minimax_h3_image_vae_fp16.safetensors",
+  "timeout": 420,
+  "refs": {
+    "MAIDEN": "refs/REF_MAIDEN_PORTRAIT.jpg",
+    "PHYSICIAN": "refs/REF_PHYSICIAN_SCENE.jpg",
+    "BLOB_BENCH": "refs/benchmark_blob.jpg",
+    "STAMP_BENCH": "refs/benchmark_stamp.jpg"
+  },
+  "items": [
+    {
+      "id": "01",
+      "filename": "01_横刷红墨团款_raw.png",
+      "prefix": "h3_cover/01",
+      "seed": 20261281,
+      "refs": ["MAIDEN", "BLOB_BENCH"],
+      "prompt": "A cinematic 3:4 vertical WeChat Video Account cover photograph matching the aesthetic and top calligraphy layout hierarchy of <Picture 2>, featuring ONLY the exact young Chinese maiden from <Picture 1> (single person only). Seated gracefully at a weathered dark wood herbal table holding a warm steaming celadon cup with both natural five-fingered hands, fresh herbs in a woven bamboo sieve beside her. Deeply shadowed bamboo canopy and dark carved wooden eaves fill the top 42% of the frame cleanly above her hairpin. Integrated native Chinese brush typography strictly in the top 42% dark area, ZERO black stroke outlines, subtle soft shadow only, authentic dry-brush flying-white warm ivory-cream calligraphy, NO quotation marks and NO brackets: Row 1 (medium-large, plain text only): 世上最好的药 ; Row 2 (extra-large bold, plain text only): 九个免费法子 ; Row 3: horizontal oval vermilion red dry-brush ink blob containing crisp warm ivory-cream calligraphy 全集 , followed by thin vertical line | and bright warm-gold retro kaishu lettering 样样不要钱 天天用得上 . Photorealistic 8K portrait, crisp Chinese characters, zero typos, no watermark."
+    },
+    {
+      "id": "02",
+      "filename": "02_右侧大红印款_raw.png",
+      "prefix": "h3_cover/02",
+      "seed": 20261282,
+      "refs": ["PHYSICIAN", "STAMP_BENCH"],
+      "prompt": "A cinematic 3:4 vertical WeChat Video Account cover photograph matching the elderly herbal physician and courtyard of <Picture 1> and the vertical calligraphy + right-side red stamp layout of <Picture 2>. Seated behind a dark wooden herbal table smiling warmly while both natural five-fingered hands sort fresh green herbs beside ceramic jars and a warm celadon teacup. Top 40% deeply shadowed eaves and bamboo canopy above his topknot hairpin. Integrated native Chinese brush typography, ZERO black stroke outlines, subtle soft shadow only, NO quotation marks and NO brackets: Row 1 (plain text only): 比补品更管用 ; Row 2 (plain text only): 这九个养生法 ; Row 3 (extra-large bold, plain text only): 一分钱不用花 ; gold kaishu subtitle directly beneath Row 3: 喝水泡脚全在日常里 . On the right side next to his shoulder, paint a large hand-brushed vertical oval vermilion red dry-brush ink stamp containing crisp vertical ivory-cream calligraphy 干货 . Photorealistic 8K portrait, zero typos, no watermark."
+    },
+    {
+      "id": "03",
+      "filename": "03_师徒同框_飞白金划款_raw.png",
+      "prefix": "h3_cover/03",
+      "seed": 20261283,
+      "refs": ["PHYSICIAN", "MAIDEN", "STAMP_BENCH"],
+      "prompt": "A cinematic 3:4 vertical WeChat Video Account cover photograph featuring BOTH the elderly herbal physician from <Picture 1> on the left and the young Chinese maiden from <Picture 2> on the right behind a sunlit bamboo courtyard wooden herbal table, positioned cleanly in the lower 55% of the frame so the top 42% deeply shadowed bamboo canopy leaves generous room above both heads, matching the unoutlined dry-brush calligraphy texture of <Picture 3>. Integrated native typography strictly in the top 42% dark header area, ZERO black stroke outlines, subtle soft shadow only, NO quotation marks and NO brackets: Row 1 (plain text only): 世上最好的药 ; Row 2 (extra-large bold, plain text only): 藏在日常日子里 ; Row 3 (plain text only): 九招养好全身 ; directly beneath Row 3 draw a sweeping warm-gold dry-brush calligraphic arc underline stroke; below the arc on the left a vermilion red ink blob containing 必看 and on the right gold kaishu lettering 简单实用 一学就会 . Photorealistic 8K portrait, zero typos, no watermark."
+    }
+  ]
+}

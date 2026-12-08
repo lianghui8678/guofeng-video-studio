@@ -1,0 +1,22 @@
+{
+  "width": 1536,
+  "height": 2720,
+  "unet": "minimax_h3_image_pruned_w4a8.safetensors",
+  "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+  "vae": "minimax_h3_image_vae_fp16.safetensors",
+  "timeout": 420,
+  "refs": {
+    "PHYSICIAN": "refs/REF_PHYSICIAN_SCENE.jpg",
+    "MAIDEN": "refs/REF_MAIDEN_PORTRAIT.jpg"
+  },
+  "items": [
+    {
+      "id": "L01",
+      "filename": "L01.png",
+      "prefix": "h3_shot/L01",
+      "seed": 20261201,
+      "refs": ["PHYSICIAN", "MAIDEN"],
+      "prompt": "Vertical 9:16 photorealistic ancient Chinese sunlit bamboo courtyard herbal veranda scene matching <Picture 1> and <Picture 2>. Medium-wide establishing shot: the elderly silver-haired white-bearded Chinese physician from <Picture 1> in coarse tea-brown linen robe and the young East Asian woman from <Picture 2> in pale celadon-green sheer floral robe stand around a rich weathered wooden herbal table overflowing with woven bamboo sieves of fresh green medicinal leaves, earthenware teapots, celadon cups, ceramic jars, wooden mortar and pestle, and neatly tied dried herb bundles. Warm dappled sunlight through lush green bamboo, film halation, shallow depth of field, zero text, zero split-screen, zero border, zero watermark."
+    }
+  ]
+}
